@@ -1,2 +1,4 @@
 # MyFIrstRepo
 Its a GitHub learning practice.
+I am trying to understand the features in GitHub which presently seems confusy.
+My first attempt at fetch failed to fetch the requisite datat.
